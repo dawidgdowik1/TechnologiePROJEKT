@@ -10,7 +10,7 @@ Projekt zrealizowany w ramach przedmiotu **Technologie chmurowe**. Celem projekt
 * **Warstwa danych:** relacyjna baza danych MySQL w usłudze Amazon RDS (`voting-db`).
 
 ## Struktura repozytorium
-* `app/app.py` – kod źródłowy aplikacji głosowania (Flask + PyMySQL) łączącej się z Amazon RDS.
-* `app/requirements.txt` – lista bibliotek Pythona wymaganych do uruchomienia aplikacji.
+* `apps/app.py` – kod źródłowy aplikacji głosowania (Flask + PyMySQL) łączącej się z Amazon RDS.
+* `apps/requirements.txt` – lista bibliotek Pythona wymaganych do uruchomienia aplikacji.
 * `scripts/setup_ec2.sh` – komendy konfiguracyjne z terminala EC2 (inicjalizacja bazy oraz konfiguracja usługi `systemd` z serwerem Gunicorn).
 * `tests/load_test.py` – wielowątkowy skrypt w języku Python (HTTP Keep-Alive) wykorzystany do testów obciążeniowych.
